@@ -1,0 +1,25 @@
+{
+  "filas": 8,
+  "cols": 11,
+  "grid": [
+    "....POCION.",
+    "...HARRY...",
+    "VARITA.....",
+    "...DRAGON..",
+    ".LUMOS.....",
+    ".DUENDE....",
+    "...MUGGLES.",
+    "....SNAPE.."
+  ],
+  "palabras": [
+    { "id": "1H", "numero": 1, "orientacion": "H", "fila": 0, "columna": 4, "longitud": 6, "palabra": "POCION", "pista": "Liquido magico preparado en un caldero" },
+    { "id": "2H", "numero": 2, "orientacion": "H", "fila": 1, "columna": 3, "longitud": 5, "palabra": "HARRY", "pista": "El joven mago con cicatriz" },
+    { "id": "3H", "numero": 3, "orientacion": "H", "fila": 2, "columna": 0, "longitud": 6, "palabra": "VARITA", "pista": "Instrumento de madera para hacer magia" },
+    { "id": "4H", "numero": 4, "orientacion": "H", "fila": 3, "columna": 3, "longitud": 6, "palabra": "DRAGON", "pista": "Criatura voladora y peligrosa" },
+    { "id": "5H", "numero": 5, "orientacion": "H", "fila": 4, "columna": 1, "longitud": 5, "palabra": "LUMOS", "pista": "Hechizo para iluminar la varita" },
+    { "id": "6H", "numero": 6, "orientacion": "H", "fila": 5, "columna": 1, "longitud": 6, "palabra": "DUENDE", "pista": "Criatura pequeña y traviesa" },
+    { "id": "7H", "numero": 7, "orientacion": "H", "fila": 6, "columna": 3, "longitud": 7, "palabra": "MUGGLES", "pista": "Personas sin habilidades magicas" },
+    { "id": "8H", "numero": 8, "orientacion": "H", "fila": 7, "columna": 4, "longitud": 5, "palabra": "SNAPE", "pista": "Profesor de Pociones" },
+    { "id": "1V", "numero": 9, "orientacion": "V", "fila": 0, "columna": 4, "longitud": 8, "palabra": "PATRONUS", "pista": "Encantamiento protector contra Dementores" }
+  ]
+}

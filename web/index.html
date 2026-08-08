@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Te Amo ❤️</title>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-wrapper">
+    <header class="main-header">
+      <h1 class="glow-title">TE AMO ❤️</h1>
+      <p class="sub-title">✨ Un detalle especial hecho con mucho amor para ti ✨</p>
+      <div id="visitas-badge" class="visitas-badge">Cargando magia...</div>
+    </header>
+
+    <main class="content-box">
+      <nav class="navigation-bar" role="navigation" aria-label="Secciones del regalo">
+        <button id="nav-carta" class="nav-btn active" data-section="carta" aria-label="Abrir mensajito"> Mensajito ❤️</button>
+        <button id="nav-crucigrama" class="nav-btn" data-section="crucigrama" aria-label="Abrir crucigrama">🧩 Crucigrama</button>
+        <button id="nav-trivia" class="nav-btn" data-section="trivia" aria-label="Abrir trivia">🔮 Trivia Potterhead</button>
+      </nav>
+
+      <!-- Panel 1: Carta -->
+      <section id="seccion-carta" class="panel-section active">
+        <article class="card-body">
+          <h2 class="section-title">Un Mensaje Para Ti</h2>
+          <p class="text-paragraph">
+            Tu sonrisa es de las cosas mas bonitas que me ha tocado ver en la vida.<br>
+            Contigo todo se siente mas facil, mas calido, mas nuestro.<br>
+            Eres esa persona que hace que todo tenga más sentido.<br>
+            No necesito que pase nada especial para sentirme feliz, me basta con saber que estas ahi.<br>
+            Contigo he aprendido que el amor tambien se construye en lo simple, en lo cotidiano, en las cosas pequenas.<br>
+            Gracias por ser mi lugar seguro, mi calma y mi alegria al mismo tiempo.
+          </p>
+        </article>
+      </section>
+
+      <!-- Panel 2: Crucigrama -->
+      <section id="seccion-crucigrama" class="panel-section">
+        <article class="card-body">
+          <h2 class="section-title">Crucigrama Magico</h2>
+          <p class="instruction-text">
+            Completa las celdas con las palabras correctas segun las pistas.
+            <span id="crucigrama-timer" class="timer-badge">00:00</span>
+            <span id="crucigrama-progreso" class="timer-badge">0 / 0 palabras</span>
+          </p>
+
+          <div class="crucigrama-layout">
+            <div id="crossword-grid" class="crossword-grid"></div>
+            <div class="clues-container">
+              <div class="clues-block">
+                <h3>Horizontales</h3>
+                <ul id="clues-horizontal" class="clue-list"></ul>
+              </div>
+              <div class="clues-block">
+                <h3>Verticales</h3>
+                <ul id="clues-vertical" class="clue-list"></ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="controls-wrapper">
+            <button id="btn-verificar-crucigrama" class="action-btn" aria-label="Verificar respuestas del crucigrama">Verificar Crucigrama</button>
+            <button id="btn-pista-crucigrama" class="action-btn secondary" aria-label="Revelar una letra del crucigrama">Revelar letra (3)</button>
+            <button id="btn-reiniciar-crucigrama" class="action-btn secondary" aria-label="Comenzar otra ronda de crucigrama">Jugar otra ronda 🔄</button>
+          </div>
+
+          <p id="crucigrama-status" class="status-message" aria-live="polite"></p>
+        </article>
+      </section>
+
+      <!-- Panel 3: Trivia -->
+      <section id="seccion-trivia" class="panel-section">
+        <article class="card-body">
+          <h2 class="section-title">Trivia del Mundo Magico</h2>
+
+          <div class="quiz-wrapper">
+            <p id="question-progress" class="question-progress"></p>
+            <p id="question-display" class="question-text">Cargando pregunta...</p>
+            <div id="options-grid" class="options-container"></div>
+          </div>
+
+          <p id="trivia-status" class="status-message"></p>
+
+          <div class="controls-wrapper">
+            <button id="btn-actualizar-trivia" class="action-btn secondary" aria-label="Cargar una nueva trivia">Actualizar trivia 🔄</button>
+          </div>
+
+          <div id="trivia-controls" class="controls-wrapper hidden">
+            <button id="btn-reiniciar-trivia" class="action-btn" aria-label="Comenzar otra ronda de trivia">Jugar otra ronda 🔄</button>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <div id="modal-celebracion" class="modal-overlay hidden">
+      <div class="modal-content">
+        <h2 id="modal-titulo">¡Felicidades! 🎉</h2>
+        <p id="modal-mensaje">¡Has completado el juego de forma fantastica!</p>
+        <button id="btn-cerrar-modal" class="action-btn">¡Eres Increible! ❤️</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

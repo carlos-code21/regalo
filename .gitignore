@@ -1,0 +1,12 @@
+node_modules/
+dist/
+out/
+*.log
+*.db-journal
+*.db-wal
+*.db-shm
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

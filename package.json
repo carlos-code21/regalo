@@ -1,0 +1,38 @@
+{
+  "name": "regalo-magico-electron",
+  "version": "1.0.0",
+  "description": "Regalo Mágico: carta, crucigrama y trivia en Electron.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --dir",
+    "pack": "electron-builder --win nsis",
+    "installer": "electron-builder --win nsis"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0"
+  },
+  "devDependencies": {
+    "electron": "^36.4.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.regalomagico.app",
+    "productName": "RegaloMagico",
+    "asar": true,
+    "directories": { "output": "dist" },
+    "files": ["main.js", "preload.js", "src/**/*", "web/**/*", "package.json"],
+    "extraResources": [
+      { "from": "seeds", "to": "seeds" }
+    ],
+    "win": { "target": "nsis" },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Regalo Mágico"
+    }
+  }
+}
